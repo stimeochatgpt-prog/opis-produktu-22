@@ -1,0 +1,321 @@
+<div id="shopify-section-template--22392957698336__side_by_side_section_ymBPb9" class="shopify-section side-by-side-section section-padding"><style>
+    .side-by-side-section .page-width{<br />        display:flex;<br />      flex-direction:column;<br />        gap:30px;<br />    }<br />    .side-by-side-section .content-list-side{<br />      display:flex;<br />        gap:10vh;<br />    }<br />    .side-by-side-section .side-img{<br />        width:100%;<br />        height:100%;<br />    }<br />    .img-container{<br />        display:flex;<br />    }<br />    .content-side{<br />        display:flex;<br />        flex-direction:column;<br />        gap: 2rem;<br />        justify-content: center;<br />    }<br />    .content-side .heading strong{<br />        color:#F0C417 !important;<br />    }</p>
+<p>    /* FOR MOBILE PHONE */<br />    @media only screen and (max-width: 768px) {<br />        .side-by-side-section .page-width{<br />           flex-direction: column-reverse;<br />           gap:30px;<br />        }<br />        .side-by-side-section .content-list-side.right-side{<br />           flex-direction: column-reverse;<br />          gap:30px;<br />        }<br />        .side-by-side-section .content-list-side.left-side{<br />           flex-direction: column;<br />          gap:30px;<br />        }<br />        .side-by-side-section .content-side .heading p{<br />            font-size:25px !important;<br />        }<br />        .content-side{<br />            gap:10px;<br />        }<br />    }</p>
+<p>    /* ipad Air */<br />    @media only screen<br />        and (min-device-width : 768px)<br />        and (max-device-width : 1024px){<br />        .side-by-side-section .page-width{<br />           flex-direction: column-reverse;<br />           gap:30px;<br />        }<br />        .side-by-side-section .content-list-side.right-side{<br />           flex-direction: column-reverse;<br />          gap:30px;<br />        }<br />        .side-by-side-section .content-list-side.left-side{<br />           flex-direction: column;<br />          gap:30px;<br />        }<br />        .side-by-side-section .content-side .heading p{<br />            font-size:25px !important;<br />        }<br />        .content-side{<br />            gap:10px;<br />        }<br />    }</p>
+</style>
+<div class="page-width">
+<div class="content-list-side right-side">
+<div class="col_50 img-container"><img class="side-img" src="//hitway.eu/cdn/shop/files/hiwtay_bk2_1_2048x2048.jpg?v=1740119561" /></div>
+<div class="col_50 content-side">
+<div class="m-0 t-cap f-f-msb"></div>
+<div class="h2 m-0 t-cap f-f-mb heading">
+
+<strong><span dir="auto" style="vertical-align: inherit;"><span dir="auto" style="vertical-align: inherit;">Podwójny system zawieszenia</span></span></strong><span dir="auto" style="vertical-align: inherit;"><span dir="auto" style="vertical-align: inherit;">  dla komfortu</span></span>
+
+</div>
+<div class="m-0 p-small">
+
+<span dir="auto" style="vertical-align: inherit;"><span dir="auto" style="vertical-align: inherit;">Składany rower elektryczny HITWAY BK2 o przekątnej 16 cali jest wyposażony w przednie i tylne zawieszenie, które skutecznie amortyzuje wstrząsy i nierówności, zapewniając płynną i komfortową jazdę w każdym terenie. Niezależnie od tego, czy jeździsz po miejskich drogach, czy po nierównych ścieżkach, ciesz się zwiększoną stabilnością i kontrolą.</span></span>
+
+</div>
+</div>
+</div>
+<div class="content-list-side left-side">
+<div class="col_50 content-side">
+<div class="m-0 t-cap f-f-msb"></div>
+<div class="h2 m-0 t-cap f-f-mb heading">
+
+<span dir="auto" style="vertical-align: inherit;"><span dir="auto" style="vertical-align: inherit;">Łatwy mechanizm składania i  </span></span><strong><span dir="auto" style="vertical-align: inherit;"><span dir="auto" style="vertical-align: inherit;">kompaktowy rozmiar</span></span></strong>
+
+</div>
+<div class="m-0 p-small">
+
+<span dir="auto" style="vertical-align: inherit;"><span dir="auto" style="vertical-align: inherit;">Ten 16-calowy rower elektryczny składa się w kilka sekund dzięki łatwemu w obsłudze mechanizmowi. Po złożeniu, kompaktowe wymiary zaledwie 77 x 70 cm sprawiają, że idealnie nadaje się do przechowywania w małych przestrzeniach, takich jak bagażniki samochodowe, biura czy domy.</span></span>
+
+</div>
+</div>
+<div class="col_50 img-container"><img class="side-img" src="//hitway.eu/cdn/shop/files/bk2-folding-ebike-16inch_2048x2048.jpg?v=1754205796" /></div>
+</div>
+<div class="content-list-side right-side">
+<div class="col_50 img-container"><img class="side-img" src="//hitway.eu/cdn/shop/files/BK2_BLACK_760X600__2_2048x2048.jpg?v=1713455938" /></div>
+<div class="col_50 content-side">
+<div class="m-0 t-cap f-f-msb"></div>
+<div class="h2 m-0 t-cap f-f-mb heading">
+
+<strong><span dir="auto" style="vertical-align: inherit;"><span dir="auto" style="vertical-align: inherit;">Ukryty, wyjmowany akumulator</span></span></strong><span dir="auto" style="vertical-align: inherit;"><span dir="auto" style="vertical-align: inherit;">  zapewniający większe bezpieczeństwo</span></span>
+
+</div>
+<div class="m-0 p-small">
+
+<span dir="auto" style="vertical-align: inherit;"><span dir="auto" style="vertical-align: inherit;">Wyjmowany akumulator litowy jest dyskretnie zintegrowany z ramą, łącząc elegancki design z funkcją antykradzieżową. Po złożeniu roweru wystarczy wyjąć akumulator, aby naładować go lub bezpiecznie schować. Akumulator oferuje maksymalny zasięg do 70 km na jednym ładowaniu – idealny na dojazdy do pracy lub weekendowe przejażdżki.</span></span>
+
+</div>
+</div>
+</div>
+<div class="content-list-side left-side">
+<div class="col_50 content-side">
+<div class="m-0 t-cap f-f-msb"></div>
+<div class="h2 m-0 t-cap f-f-mb heading">
+
+<strong><span dir="auto" style="vertical-align: inherit;"><span dir="auto" style="vertical-align: inherit;">Pięciostopniowy asystent pedałowania</span></span></strong><span dir="auto" style="vertical-align: inherit;"><span dir="auto" style="vertical-align: inherit;">  umożliwiający indywidualną kontrolę prędkości</span></span>
+
+</div>
+<div class="m-0 p-small">
+
+<span dir="auto" style="vertical-align: inherit;"><span dir="auto" style="vertical-align: inherit;">Dzięki silnikowi o wysokiej wydajności o mocy 250 W i pięciu poziomom wspomagania pedałowania ten składany rower elektryczny pozwala wybrać idealne wsparcie prędkości dla każdej trasy — niezależnie od tego, czy potrzebujesz większej mocy na wzniesieniach, czy lekkiego wzmocnienia na codzienne dojazdy do pracy.</span></span>
+
+</div>
+</div>
+<div class="col_50 img-container"><img class="side-img" src="//hitway.eu/cdn/shop/files/hiwtay_bk2_2_2048x2048.png?v=1740120452" /></div>
+</div>
+</div>
+</div>
+<div id="shopify-section-template--22392957698336__product_page_feature_details_slider_AbnVpW" class="shopify-section features_scroll featured-deatils-slider-section section-padding section-scroll">
+
+<script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+
+<style>
+    .swiper {<br />      width: 100%;<br />      height: 100%;<br />      padding-left: 80px;<br />      padding-right: 150px;<br />    }<br />    .swiper-horizontal>.swiper-scrollbar, .swiper-scrollbar.swiper-scrollbar-horizontal{<br />      height:7px;<br />      position:relative;<br />      margin-top:50px;<br />    }<br />    .swiper-scrollbar-drag{<br />      display:block !important;<br />      background:#f0c417;<br />    }<br />    /* TABLETS ----------------------------------------------------------------------------------- */<br />   @media only screen and (min-width: 768px) {<br />   }<br />   @media only screen and (min-width: 800px) {<br />   }<br />   @media (min-width: 1024px) and (orientation: portrait) {<br />        .features-details-slider-template--22392957698336__product_page_feature_details_slider_AbnVpW .slick-list.draggable{<br />            padding-right:5%;<br />            padding-left:7rem;<br />        }<br />       .featured-deatils-section-template--22392957698336__product_page_feature_details_slider_AbnVpW{<br />          padding-right:7rem;<br />          padding-left:7rem;<br />       }<br />   }</p>
+<p>   /* COMPUTERS --------------------------------------------------------------------------------- */<br />   @media (min-width: 1024px) and (orientation: landscape) {<br />        .features-details-slider-template--22392957698336__product_page_feature_details_slider_AbnVpW .slick-list.draggable{<br />            padding-right:5%;<br />            padding-left:7rem;<br />        }<br />       .featured-deatils-section-template--22392957698336__product_page_feature_details_slider_AbnVpW{<br />          padding-right:7rem;<br />          padding-left:7rem;<br />       }<br />   }<br />   @media only screen and (min-width: 1280px) {<br />        .features-details-slider-template--22392957698336__product_page_feature_details_slider_AbnVpW .slick-list.draggable{<br />            padding-right:15%;<br />            padding-left:7rem;<br />        }<br />       .featured-deatils-section-template--22392957698336__product_page_feature_details_slider_AbnVpW{<br />          padding-right:7rem;<br />          padding-left:7rem;<br />       }<br />   }<br />   @media only screen and (min-width: 1366px) {<br />        .features-details-slider-template--22392957698336__product_page_feature_details_slider_AbnVpW .slick-list.draggable{<br />            padding-right:15%;<br />            padding-left:7rem;<br />        }<br />       .featured-deatils-section-template--22392957698336__product_page_feature_details_slider_AbnVpW{<br />          padding-right:7rem;<br />          padding-left:7rem;<br />       }<br />   }<br />   @media only screen and (min-width: 1440px) {<br />        .features-details-slider-template--22392957698336__product_page_feature_details_slider_AbnVpW .slick-list.draggable{<br />            padding-right:15%;<br />            padding-left:7rem;<br />        }<br />       .featured-deatils-section-template--22392957698336__product_page_feature_details_slider_AbnVpW{<br />          padding-right:7rem;<br />          padding-left:7rem;<br />       }<br />   }<br />   @media only screen and (min-width: 1536px) {<br />        .features-details-slider-template--22392957698336__product_page_feature_details_slider_AbnVpW .slick-list.draggable{<br />            padding-right:15%;<br />            padding-left:7rem;<br />        }<br />       .featured-deatils-section-template--22392957698336__product_page_feature_details_slider_AbnVpW{<br />          padding-right:7rem;<br />          padding-left:7rem;<br />       }<br />   }<br />   @media only screen and (min-width: 1600px) {<br />        .features-details-slider-template--22392957698336__product_page_feature_details_slider_AbnVpW .slick-list.draggable{<br />            padding-right:15%;<br />            padding-left:50px;<br />        }<br />       .featured-deatils-section-template--22392957698336__product_page_feature_details_slider_AbnVpW{<br />          padding-right:50px;<br />          padding-left:50px;<br />       }<br />   }<br />   @media only screen and (min-width: 1920px) {<br />        .features-details-slider-template--22392957698336__product_page_feature_details_slider_AbnVpW .slick-list.draggable{<br />            padding-right:15%;<br />            padding-left:50px;<br />        }<br />       .featured-deatils-section-template--22392957698336__product_page_feature_details_slider_AbnVpW{<br />          padding-right:50px;<br />          padding-left:50px;<br />       }<br />   }<br />   @media only screen and (min-width: 2560px) {<br />        .features-details-slider-template--22392957698336__product_page_feature_details_slider_AbnVpW .slick-list.draggable{<br />            padding-right:15%;<br />            padding-left:21%;<br />        }<br />       .featured-deatils-section-template--22392957698336__product_page_feature_details_slider_AbnVpW{<br />          padding-right:21%;<br />          padding-left:21%;<br />       }<br />   }<br />   .slider-product-image{<br />        width:100%;<br />        height:100%;<br />   }<br />   .features-details-slider-template--22392957698336__product_page_feature_details_slider_AbnVpW{<br />        padding-top:50px;<br />   }<br />   .product-title{<br />        padding-top:2rem;<br />        display:flex;<br />        flex-direction:column;<br />        gap:1rem;<br />   }<br />    #prev-btn-featured-slider, #next-btn-featured-slider{<br />      border-radius: 50px;<br />      border: 1px solid #000;<br />      display: flex;<br />      transition: all 0.3s ease;<br />      scale:0.9;<br />    }<br />  .arrows-container{<br />    display:flex;<br />    gap:2rem;<br />    justify-content: flex-end;<br />    padding-top:50px;<br />  }<br />    .featured-deatils-section-template--22392957698336__product_page_feature_details_slider_AbnVpW .progress{<br />      display: block;<br />      width: 100%;<br />      height: 10px;<br />      border-radius: 10px;<br />      overflow: hidden;</p>
+<p>      background-color: #f5f5f5;<br />      background-image: linear-gradient(to right, #f0c417, #f0c417);<br />      background-repeat: no-repeat;<br />      background-size: 25% 100%;</p>
+<p>      transition: background-size .4s ease-in-out;<br />    }<br />    .sr-only {<br />      position: absolute;<br />      width: 1px;<br />      height: 1px;<br />      padding: 0;<br />      margin: -1px;<br />      overflow: hidden;<br />      clip: rect(0,0,0,0);<br />      border: 0;<br />    }<br />    .featured-deatils-section-template--22392957698336__product_page_feature_details_slider_AbnVpW{<br />      padding-top:50px;<br />    }<br />    .swiper-button-next, .swiper-button-prev{<br />      position:relative;<br />    }<br />    .swiper-button-next:after, .swiper-button-prev:after{<br />      display:none;<br />    }<br />    .swiper-button-next, .swiper-button-prev{<br />      width: 50px;<br />      height: 50px;<br />      border-radius: 50px;<br />      border: 1px solid black;<br />      left: 0;<br />      right: 0;<br />    }<br />   /* FOR MOBILE PHONE */<br />    @media only screen and (max-width: 768px) {<br />        .arrows-container{<br />          padding-top:40px;<br />        }<br />        .features-details-slider-template--22392957698336__product_page_feature_details_slider_AbnVpW .slick-list.draggable{<br />            padding-left:20px;<br />            padding-right:15%;<br />        }<br />        .arrows-container{<br />            gap:1rem;<br />            justify-content: center;<br />        }<br />        #prev-btn-featured-slider, #next-btn-featured-slider{<br />          scale:0.8;<br />        }<br />      .swiper{<br />        padding-left:20px;<br />        padding-right:20px;<br />      }<br />    }</p>
+</style>
+<div class="page-width">
+<h1 class="f-f-mb m-0 center"><span dir="auto" style="vertical-align: inherit;"><span dir="auto" style="vertical-align: inherit;">Funkcje i szczegóły</span></span></h1>
+</div>
+<div class="swiper mySwiper swiper-initialized swiper-horizontal swiper-backface-hidden">
+<div id="swiper-wrapper-43113e0703f6e91b" class="features-details-slider-template--22392957698336__product_page_feature_details_slider_AbnVpW swiper-wrapper" aria-live="polite">
+<div class="features-details-item swiper-slide swiper-slide-active" style="width: 1136.5px; margin-right: 20px;" role="group" aria-label="1 / 4">
+<div class="product-slider-product-image-container"><img class="slider-product-image" src="//hitway.eu/cdn/shop/files/650-400_2048x2048.jpg?v=1713750180" /></div>
+<div class="item-product-content">
+<div class="product-title">
+<h3 class="m-0 f-f-mm m-h3 l-h-normal"><span dir="auto" style="vertical-align: inherit;"><span dir="auto" style="vertical-align: inherit;">Wygodne siedzenie</span></span></h3>
+<div class="m-0 main-f f-f-mr p-small l-h-normal">
+
+<span dir="auto" style="vertical-align: inherit;"><span dir="auto" style="vertical-align: inherit;">Model BK2 jest wyposażony w wygodne, miękkie, wyściełane siedzisko o ergonomicznej konstrukcji, oferujące doskonałe podparcie, gwarantując płynną i przyjemną jazdę nawet podczas dłuższych podróży. Ta przemyślana konstrukcja pomaga zmniejszyć dyskomfort, zapewniając wygodę i relaks podczas długich podróży.</span></span>
+
+</div>
+</div>
+</div>
+</div>
+<div class="features-details-item swiper-slide swiper-slide-next" style="width: 1136.5px; margin-right: 20px;" role="group" aria-label="2 / 4">
+<div class="product-slider-product-image-container"><img class="slider-product-image" src="//hitway.eu/cdn/shop/files/12_cbc378f7-51f4-4a74-ba78-9b7db5fb7c19_2048x2048.png?v=1740120574" /></div>
+<div class="item-product-content">
+<div class="product-title">
+<h3 class="m-0 f-f-mm m-h3 l-h-normal"><span dir="auto" style="vertical-align: inherit;"><span dir="auto" style="vertical-align: inherit;">Tylny bagażnik</span></span></h3>
+<div class="m-0 main-f f-f-mr p-small l-h-normal">
+
+<span dir="auto" style="vertical-align: inherit;"><span dir="auto" style="vertical-align: inherit;">BK2 oferuje wygodny i praktyczny tylny pokład, który pozwala bez wysiłku przewozić ładunek, zarówno duże przedmioty, jak i niezbędne przedmioty codziennego użytku. Na pokładzie można również zamontować schowek, aby zwiększyć przestrzeń bagażową, ułatwiając bezpieczny i wydajny transport większej ilości rzeczy podczas jazdy.</span></span>
+
+</div>
+</div>
+</div>
+</div>
+<div class="features-details-item swiper-slide" style="width: 1136.5px; margin-right: 20px;" role="group" aria-label="3 / 4">
+<div class="product-slider-product-image-container"><img class="slider-product-image" src="//hitway.eu/cdn/shop/files/14_2048x2048.png?v=1730779035" /></div>
+<div class="item-product-content">
+<div class="product-title">
+<h3 class="m-0 f-f-mm m-h3 l-h-normal"><span dir="auto" style="vertical-align: inherit;"><span dir="auto" style="vertical-align: inherit;">Taśma odblaskowa na obręcz</span></span></h3>
+<div class="m-0 main-f f-f-mr p-small l-h-normal">
+
+<span dir="auto" style="vertical-align: inherit;"><span dir="auto" style="vertical-align: inherit;">Nasza innowacyjna odblaskowa taśma na obręcz jest umieszczona zarówno po lewej, jak i prawej stronie całego koła, zastępując tradycyjne odblaski. Taka konstrukcja zapewnia widoczność 360°, dzięki czemu jesteś dobrze widoczny z każdej strony nawet w warunkach słabego oświetlenia.</span></span>
+
+</div>
+</div>
+</div>
+</div>
+<div class="features-details-item swiper-slide" style="width: 1136.5px; margin-right: 20px;" role="group" aria-label="4 / 4">
+<div class="product-slider-product-image-container"><img class="slider-product-image" src="//hitway.eu/cdn/shop/files/13_e95154de-e518-4139-ac58-193572de88ec_2048x2048.png?v=1740120575" /></div>
+<div class="item-product-content">
+<div class="product-title">
+<h3 class="m-0 f-f-mm m-h3 l-h-normal"><span dir="auto" style="vertical-align: inherit;"><span dir="auto" style="vertical-align: inherit;">Hamulce tarczowe</span></span></h3>
+<div class="m-0 main-f f-f-mr p-small l-h-normal">
+
+<span dir="auto" style="vertical-align: inherit;"><span dir="auto" style="vertical-align: inherit;">Model BK2 jest wyposażony w niezawodne i mocne hamulce tarczowe, zapewniające doskonałą siłę hamowania i bezpieczeństwo w każdej sytuacji. Niezależnie od tego, czy poruszasz się po zatłoczonych ulicach, czy zjeżdżasz ze wzniesienia, hamulce tarczowe dają Ci pełną kontrolę nad momentem i miejscem zatrzymania, zapewniając spokój ducha i pewność podczas jazdy.</span></span>
+
+</div>
+</div>
+</div>
+</div>
+</div>
+<div class="swiper-scrollbar swiper-scrollbar-horizontal swiper-scrollbar-lock" style="display: none;">
+<div class="swiper-scrollbar-drag" style="transform: translate3d(0px, 0px, 0px); width: 0px;"></div>
+</div>
+<div class="arrows-container">
+<div class="swiper-button-prev swiper-button-disabled swiper-button-lock" tabindex="-1" role="button" aria-label="Poprzedni slajd" aria-controls="swiper-wrapper-43113e0703f6e91b" aria-disabled="true"></div>
+<div class="swiper-button-next swiper-button-disabled swiper-button-lock" tabindex="-1" role="button" aria-label="Następny slajd" aria-controls="swiper-wrapper-43113e0703f6e91b" aria-disabled="true"></div>
+</div>
+&nbsp;
+
+</div>
+<script>
+  var swiper = new Swiper(".mySwiper", {
+    slidesPerView: 1,
+    spaceBetween: 20,
+    navigation: {
+      nextEl: ".swiper-button-next",
+      prevEl: ".swiper-button-prev",
+    },
+    scrollbar: {
+      el: ".swiper-scrollbar",
+    },
+      breakpoints: {
+        640: {
+          slidesPerView: 1,
+        },
+        768: {
+          slidesPerView: 1,
+        },
+        1024: {
+          slidesPerView: 4,
+        },
+      },
+  });
+</script>
+
+</div>
+<div id="shopify-section-template--22392957698336__product_page_package_A3yHyG" class="shopify-section package-section section-padding"><style>
+    .package-section{<br />        background: #F8F8F8;<br />    }<br />    .package-img{<br />        width:100%;<br />        height:100%;<br />        object-fit:contain;<br />        border: 2px solid #00000012;<br />        border-radius:16px;<br />        padding: 1rem 3rem;<br />    }<br />    .package-container{<br />        display:grid;<br />        grid-template-columns: repeat(4, 1fr);<br />        column-gap:4rem;<br />        row-gap:2rem;<br />        padding-top:80px;<br />    }<br />    .package-item{<br />        display: flex;<br />        flex-direction: column;<br />        gap: 1rem;<br />    }<br />    .package-img{</p>
+<p>    }<br />    /* FOR MOBILE PHONE */<br />    @media only screen and (max-width: 768px) {<br />        .package-container{<br />            grid-template-columns: repeat(2, 1fr);<br />            column-gap:3rem;<br />            row-gap:2rem;<br />            padding-top:30px;<br />        }<br />    }</p>
+</style>
+<div class="page-width">
+<h1 class="f-f-mb m-0 center"><span dir="auto" style="vertical-align: inherit;"><span dir="auto" style="vertical-align: inherit;">Co znajduje się w pakiecie?</span></span></h1>
+<div class="package-container">
+<div class="package-item">
+
+<img class="package-img" src="//hitway.eu/cdn/shop/files/bk2-wl-grey_2048x2048.png?v=1740121527" />
+<p class="m-0 f-f-msb center"><span dir="auto" style="vertical-align: inherit;"><span dir="auto" style="vertical-align: inherit;">Rower elektryczny x 1</span></span></p>
+
+</div>
+<div class="package-item">
+
+<img class="package-img" src="//hitway.eu/cdn/shop/files/BK2_2048x2048.png?v=1740121345" />
+<p class="m-0 f-f-msb center"><span dir="auto" style="vertical-align: inherit;"><span dir="auto" style="vertical-align: inherit;">Instrukcja x 1</span></span></p>
+
+</div>
+<div class="package-item">
+
+<img class="package-img" src="//hitway.eu/cdn/shop/files/bicycle_pump_2048x2048.png?v=1713496582" />
+<p class="m-0 f-f-msb center"><span dir="auto" style="vertical-align: inherit;"><span dir="auto" style="vertical-align: inherit;">Pompka rowerowa x 1</span></span></p>
+
+</div>
+<div class="package-item">
+
+<img class="package-img" src="//hitway.eu/cdn/shop/files/Lock_2048x2048.png?v=1713496583" />
+<p class="m-0 f-f-msb center"><span dir="auto" style="vertical-align: inherit;"><span dir="auto" style="vertical-align: inherit;">Zamek x 1</span></span></p>
+
+</div>
+<div class="package-item">
+
+<img class="package-img" src="//hitway.eu/cdn/shop/files/CHARGER_2048x2048.png?v=1713496583" />
+<p class="m-0 f-f-msb center"><span dir="auto" style="vertical-align: inherit;"><span dir="auto" style="vertical-align: inherit;">Ładowarka baterii x 1</span></span></p>
+
+</div>
+<div class="package-item">
+
+<img class="package-img" src="//hitway.eu/cdn/shop/files/Installation_tools_2048x2048.png?v=1713496582" />
+<p class="m-0 f-f-msb center"><span dir="auto" style="vertical-align: inherit;"><span dir="auto" style="vertical-align: inherit;">Narzędzia instalacyjne x 1</span></span></p>
+
+</div>
+<div class="package-item">
+
+<img class="package-img" src="//hitway.eu/cdn/shop/files/KEYS_2048x2048.png?v=1713496582" />
+<p class="m-0 f-f-msb center"><span dir="auto" style="vertical-align: inherit;"><span dir="auto" style="vertical-align: inherit;">Klucz x 2</span></span></p>
+
+</div>
+</div>
+</div>
+</div>
+<div id="shopify-section-template--22392957698336__product_page_specs_qhGqfd" class="shopify-section specs_scroll specs-section section-padding section-scroll"><style>
+    .specs-section.section-padding{<br />        padding-bottom:0px;<br />    }<br />    .specs-content {<br />        padding:20px 0px 40px;<br />        padding-left:3rem;</p>
+<p>    }<br />    .specs-content ul{<br />        display:grid;<br />        row-gap: 3rem;<br />        padding-left:0px;<br />    }<br />    .specs-acordian{<br />        padding:50px 15vh;<br />    }<br />    .specs-acordian h3{<br />        cursor:pointer;<br />        padding:15px 0px;<br />        display:flex;<br />        gap:1rem;</p>
+<p>    }<br />    .specs-acordian h3 span{<br />        width:20px;<br />    }<br />    .specs-acordian h3 span:before{<br />        content: "+";<br />        display:block;<br />        margin-top:-3px;</p>
+<p>    }<br />    .specs-acordian h3.ui-state-active span:before{<br />        content: "-";<br />        margin-top:0px;</p>
+<p>    }<br />    .specs-content ul li{<br />        display:flex;<br />        flex-direction:column;<br />        gap:1rem;</p>
+<p>    }<br />    .specs-content ul li strong{<br />        text-transform: uppercase;<br />        font-family: "Montserrat-Bold" !important;<br />    }<br />    .specs-content ul{<br />        grid-template-columns: 1fr 1fr 1fr;</p>
+<p>    }<br />    .img_specs{<br />        width:100%;<br />        height:100%;<br />        object-fit:contain;<br />    }<br />    .specs-content-block{<br />        padding: 2rem 5rem;<br />        background-color:#F8F8F8;<br />        border-radius:6px;<br />        height:fit-content;<br />    }<br />    .specs-content-block ul{<br />        display:flex;<br />        flex-direction:column;<br />        gap:1rem;</p>
+<p>    }<br />    .specs-content-block ul li{<br />        flex-direction:row;<br />    }<br />    .specs-content.half-display{<br />        display:flex;<br />        gap:4rem;</p>
+<p>    }<br />    .specs-content.half-display .specs-image, .specs-content.half-display .specs-content-block{<br />        width:50%;<br />    }<br />    .specs-content .specs-content-block ul li{<br />        justify-content: space-between;<br />    }<br />    .specs-content-block ul li{<br />        border-bottom: 1px solid #00000012;<br />        padding: 0px 3rem 1rem 2rem;<br />    }<br />    /* FOR MOBILE PHONE */<br />    @media only screen and (max-width: 768px) {<br />        .specs-acordian{<br />          padding:30px 0px;<br />        }<br />        .specs-acordian h3{<br />            flex-direction: row-reverse;<br />            justify-content: space-between;<br />        }<br />        .specs-content{<br />            padding-left:0px;<br />            padding-top: 0px;<br />            padding-bottom:10px;<br />            border-bottom:1px solid black;<br />        }<br />        .specs-content ul{<br />            grid-template-columns: 1fr 1fr;<br />            column-gap: 3rem;<br />            row-gap:2.5rem;<br />        }<br />        .specs-content.half-display{<br />            flex-direction:column;<br />            gap:2rem;<br />        }<br />        .specs-content.half-display .specs-image, .specs-content.half-display .specs-content-block{<br />            width:100%;<br />        }<br />        .specs-content-block{<br />            padding: 0px 20px;<br />        }<br />        .specs-content-block ul li{<br />            padding: 0px 10px 1rem;<br />        }<br />    }</p>
+</style>
+<div class="page-width">
+<h1 class="f-f-mb m-0 center"><span dir="auto" style="vertical-align: inherit;"><span dir="auto" style="vertical-align: inherit;">Specyfikacje</span></span></h1>
+<div class="specs-acordian ui-accordion ui-widget ui-helper-reset" role="tablist">
+<h3 id="ui-id-13" class="m-0 f-f-mb t-up ui-accordion-header ui-corner-top ui-state-default ui-accordion-header-active ui-state-active ui-accordion-icons" tabindex="0" role="tab" aria-controls="ui-id-14" aria-selected="true" aria-expanded="true"><span dir="auto" style="vertical-align: inherit;"><span dir="auto" style="vertical-align: inherit;">Dane techniczne</span></span></h3>
+<div id="ui-id-14" class="ui-accordion-content ui-corner-bottom ui-helper-reset ui-widget-content ui-accordion-content-active" role="tabpanel" aria-labelledby="ui-id-13" aria-hidden="false">
+<div class="specs-content ">
+<div class="">
+<ul>
+ 	<li><strong><span dir="auto" style="vertical-align: inherit;"><span dir="auto" style="vertical-align: inherit;">Silnik</span></span></strong><span dir="auto" style="vertical-align: inherit;"><span dir="auto" style="vertical-align: inherit;">Silnik piasty 250 W</span></span></li>
+ 	<li><strong><span dir="auto" style="vertical-align: inherit;"><span dir="auto" style="vertical-align: inherit;">Bateria</span></span></strong><span dir="auto" style="vertical-align: inherit;"><span dir="auto" style="vertical-align: inherit;">Akumulator litowy 36 V 7,8 Ah</span></span></li>
+ 	<li><strong><span dir="auto" style="vertical-align: inherit;"><span dir="auto" style="vertical-align: inherit;">Wyświetlacz</span></span></strong><span dir="auto" style="vertical-align: inherit;"><span dir="auto" style="vertical-align: inherit;">Inteligentny wyświetlacz LCD</span></span></li>
+ 	<li><strong><span dir="auto" style="vertical-align: inherit;"><span dir="auto" style="vertical-align: inherit;">Maksymalna prędkość</span></span></strong><span dir="auto" style="vertical-align: inherit;"><span dir="auto" style="vertical-align: inherit;">25 kilometrów na godzinę</span></span></li>
+ 	<li><strong><span dir="auto" style="vertical-align: inherit;"><span dir="auto" style="vertical-align: inherit;">Zakres</span></span></strong><span dir="auto" style="vertical-align: inherit;"><span dir="auto" style="vertical-align: inherit;">35-70 kilometrów</span></span></li>
+ 	<li><strong><span dir="auto" style="vertical-align: inherit;"><span dir="auto" style="vertical-align: inherit;">Kąt wspinaczki</span></span></strong><span dir="auto" style="vertical-align: inherit;"><span dir="auto" style="vertical-align: inherit;">Do 25°</span></span></li>
+ 	<li><strong><span dir="auto" style="vertical-align: inherit;"><span dir="auto" style="vertical-align: inherit;">Rama</span></span></strong><span dir="auto" style="vertical-align: inherit;"><span dir="auto" style="vertical-align: inherit;">Stop magnezu</span></span></li>
+ 	<li><strong><span dir="auto" style="vertical-align: inherit;"><span dir="auto" style="vertical-align: inherit;">Przedni widelec</span></span></strong><span dir="auto" style="vertical-align: inherit;"><span dir="auto" style="vertical-align: inherit;">Amortyzowany przedni widelec</span></span></li>
+ 	<li><strong><span dir="auto" style="vertical-align: inherit;"><span dir="auto" style="vertical-align: inherit;">Układ napędowy</span></span></strong><span dir="auto" style="vertical-align: inherit;"><span dir="auto" style="vertical-align: inherit;">Napęd jednobiegowy</span></span></li>
+ 	<li><strong><span dir="auto" style="vertical-align: inherit;"><span dir="auto" style="vertical-align: inherit;">Opony</span></span></strong><span dir="auto" style="vertical-align: inherit;"><span dir="auto" style="vertical-align: inherit;">16-calowa opona pneumatyczna</span></span></li>
+ 	<li><strong><span dir="auto" style="vertical-align: inherit;"><span dir="auto" style="vertical-align: inherit;">Opakowanie/masa netto</span></span></strong><span dir="auto" style="vertical-align: inherit;"><span dir="auto" style="vertical-align: inherit;">27,84 kg/22,31 kg</span></span></li>
+ 	<li><strong><span dir="auto" style="vertical-align: inherit;"><span dir="auto" style="vertical-align: inherit;">Czas ładowania</span></span></strong><span dir="auto" style="vertical-align: inherit;"><span dir="auto" style="vertical-align: inherit;">4-5 godzin</span></span></li>
+</ul>
+</div>
+</div>
+</div>
+<h3 id="ui-id-15" class="m-0 f-f-mb t-up ui-accordion-header ui-corner-top ui-accordion-header-collapsed ui-state-default ui-accordion-icons accordion-header-active ui-state-active" tabindex="-1" role="tab" aria-controls="ui-id-16" aria-selected="true" aria-expanded="false"><span dir="auto" style="vertical-align: inherit;"><span dir="auto" style="vertical-align: inherit;">Geometria</span></span></h3>
+<div id="ui-id-16" class="ui-accordion-content ui-corner-bottom ui-helper-reset ui-widget-content accordion-content-active" role="tabpanel" aria-labelledby="ui-id-15" aria-hidden="true">
+<div class="specs-content half-display ">
+<div class="specs-image"><img class="img_specs" src="//hitway.eu/cdn/shop/files/2I_SZC7HUW1E_02_W5YUVQ_2048x2048.jpg?v=1740121408" /></div>
+<div class="specs-content-block">
+<ul>
+ 	<li><strong><span dir="auto" style="vertical-align: inherit;"><span dir="auto" style="vertical-align: inherit;">Całkowita długość</span></span></strong><span dir="auto" style="vertical-align: inherit;"><span dir="auto" style="vertical-align: inherit;">143 cm</span></span></li>
+ 	<li><strong><span dir="auto" style="vertical-align: inherit;"><span dir="auto" style="vertical-align: inherit;">B Wysokość kierownicy</span></span></strong><span dir="auto" style="vertical-align: inherit;"><span dir="auto" style="vertical-align: inherit;">99-115 cm</span></span></li>
+ 	<li><strong><span dir="auto" style="vertical-align: inherit;"><span dir="auto" style="vertical-align: inherit;">Rozstaw osi C</span></span></strong><span dir="auto" style="vertical-align: inherit;"><span dir="auto" style="vertical-align: inherit;">102 cm</span></span></li>
+ 	<li><strong><span dir="auto" style="vertical-align: inherit;"><span dir="auto" style="vertical-align: inherit;">D Wysokość przekroku</span></span></strong><span dir="auto" style="vertical-align: inherit;"><span dir="auto" style="vertical-align: inherit;">82-96 cm</span></span></li>
+ 	<li><strong><span dir="auto" style="vertical-align: inherit;"><span dir="auto" style="vertical-align: inherit;">Długość rury górnej E</span></span></strong><span dir="auto" style="vertical-align: inherit;"><span dir="auto" style="vertical-align: inherit;">56 cm</span></span></li>
+ 	<li><strong><span dir="auto" style="vertical-align: inherit;"><span dir="auto" style="vertical-align: inherit;">Średnica koła F</span></span></strong><span dir="auto" style="vertical-align: inherit;"><span dir="auto" style="vertical-align: inherit;">16''</span></span></li>
+ 	<li><strong><span dir="auto" style="vertical-align: inherit;"><span dir="auto" style="vertical-align: inherit;">Długość kierownicy G</span></span></strong><span dir="auto" style="vertical-align: inherit;"><span dir="auto" style="vertical-align: inherit;">60 cm</span></span></li>
+ 	<li><strong><span dir="auto" style="vertical-align: inherit;"><span dir="auto" style="vertical-align: inherit;">Rozmiar po złożeniu</span></span></strong><span dir="auto" style="vertical-align: inherit;"><span dir="auto" style="vertical-align: inherit;">77*43*70 cm</span></span></li>
+ 	<li><strong><span dir="auto" style="vertical-align: inherit;"><span dir="auto" style="vertical-align: inherit;">Wzrost jeźdźca</span></span></strong><span dir="auto" style="vertical-align: inherit;"><span dir="auto" style="vertical-align: inherit;">160-180 cm</span></span></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</div>
+<script>
+    $('.specs-acordian').accordion({
+      collapsible:true,
+      heightStyle: "content",
+      beforeActivate: function(event, ui) {
+             // The accordion believes a panel is being opened
+            if (ui.newHeader[0]) {
+                var currHeader  = ui.newHeader;
+                var currContent = currHeader.next('.ui-accordion-content');
+             // The accordion believes a panel is being closed
+            } else {
+                var currHeader  = ui.oldHeader;
+                var currContent = currHeader.next('.ui-accordion-content');
+            }
+             // Since we've changed the default behavior, this detects the actual status
+            var isPanelSelected = currHeader.attr('aria-selected') == 'true';
+            
+             // Toggle the panel's header
+            currHeader.toggleClass('ui-corner-all',isPanelSelected).toggleClass('accordion-header-active ui-state-active ui-corner-top',!isPanelSelected).attr('aria-selected',((!isPanelSelected).toString()));
+            
+            // Toggle the panel's icon
+            currHeader.children('.ui-icon').toggleClass('ui-icon-triangle-1-e',isPanelSelected).toggleClass('ui-icon-triangle-1-s',!isPanelSelected);
+            
+             // Toggle the panel's content
+            currContent.toggleClass('accordion-content-active',!isPanelSelected)    
+            if (isPanelSelected) { currContent.slideUp(); }  else { currContent.slideDown(); }
+
+            return false; // Cancels the default action
+        }
+    });
+    $('.specs-acordian').accordion('option', 'active', 0);
+    
+      $('.specs-acordian').accordion('option', 'active', 1);
+    
+</script>
+
+</div>
